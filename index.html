@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Versalo — Translate Your Shopify Store into 30 Languages</title>
+<meta name="description" content="Versalo translates your Shopify store into 30 languages in one click, so you can sell internationally with consistent, on-brand product pages. Start for $19/month.">
+<link rel="canonical" href="https://soewal19.github.io/versalo-landing-page/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Versalo">
+<meta property="og:title" content="Versalo — Sell in 30 languages by Friday">
+<meta property="og:description" content="One-click Shopify localization into 30 languages. Translate your entire store and keep a consistent brand voice in every market.">
+<meta property="og:url" content="https://soewal19.github.io/versalo-landing-page/">
+<meta property="og:image" content="https://soewal19.github.io/versalo-landing-page/assets/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Versalo — Sell in 30 languages by Friday. One-click Shopify localization.">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Versalo — Sell in 30 languages by Friday">
+<meta name="twitter:description" content="One-click Shopify localization into 30 languages. Translate your entire store and keep a consistent brand voice in every market.">
+<meta name="twitter:image" content="https://soewal19.github.io/versalo-landing-page/assets/og-image.png">
+
+<meta name="theme-color" content="#0A2318">
+<meta name="color-scheme" content="dark">
+
+<!-- Inline SVG favicon: no extra network request -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230A2318'/%3E%3Cpath d='M8 10l8 13 8-13' fill='none' stroke='%23C8F14F' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+<!-- Analytics data layer: initialised before any push so the array always exists -->
+<script>window.dataLayer = window.dataLayer || [];</script>
+
+<style>
+  :root{
+    --bg:#0A2318;
+    --bg-soft:#0E2E20;
+    --surface:#123524;
+    --surface-2:#16412C;
+    --text:#F4F2E9;
+    --muted:#A9BDAF;
+    --lime:#C8F14F;
+    --lime-hover:#D9FA7A;
+    --line:rgba(244,242,233,.12);
+    --ring:#C8F14F;
+    --radius-lg:20px;
+    --radius-md:14px;
+    --maxw:1120px;
+    --gutter:clamp(16px,5vw,32px);
+    --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji",sans-serif;
+  }
+
+  *,*::before,*::after{box-sizing:border-box;}
+
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;}
+
+  body{
+    margin:0;
+    font-family:var(--font);
+    background:
+      radial-gradient(1100px 520px at 78% -8%, rgba(200,241,79,.14), transparent 60%),
+      radial-gradient(760px 420px at 6% 4%, rgba(200,241,79,.07), transparent 62%),
+      var(--bg);
+    color:var(--text);
+    font-size:16px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+
+  h1,h2,h3{line-height:1.12;margin:0;letter-spacing:-.02em;font-weight:700;}
+  p{margin:0;}
+  ul{margin:0;padding:0;list-style:none;}
+  a{color:inherit;text-decoration:none;}
+  img,svg{max-width:100%;display:block;}
+
+  .wrap{
+    width:100%;
+    max-width:var(--maxw);
+    margin-inline:auto;
+    padding-inline:var(--gutter);
+  }
+
+  .skip-link{
+    position:absolute;left:12px;top:-64px;z-index:100;
+    background:var(--lime);color:#08200f;font-weight:700;
+    padding:10px 16px;border-radius:10px;transition:top .18s ease;
+  }
+  .skip-link:focus{top:12px;}
+
+  :focus-visible{outline:3px solid var(--ring);outline-offset:3px;border-radius:6px;}
+
+  /* ---------- Buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.5em;
+    font:inherit;font-weight:650;line-height:1;
+    padding:15px 26px;border-radius:999px;border:1px solid transparent;
+    cursor:pointer;text-align:center;max-width:100%;
+    transition:transform .16s ease,background-color .16s ease,border-color .16s ease,box-shadow .16s ease;
+  }
+  .btn-primary{
+    background:var(--lime);color:#08200f;
+    box-shadow:0 10px 30px -12px rgba(200,241,79,.7);
+  }
+  .btn-primary:hover{background:var(--lime-hover);transform:translateY(-2px);}
+  .btn-primary:active{transform:translateY(0);}
+  .btn-ghost{
+    background:transparent;color:var(--text);border-color:var(--line);
+  }
+  .btn-ghost:hover{border-color:var(--lime);color:var(--lime);}
+  .btn-block{width:100%;}
+
+  /* ---------- Header ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(10,35,24,.82);
+    backdrop-filter:blur(10px);
+    -webkit-backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{
+    display:flex;align-items:center;justify-content:space-between;gap:16px;
+    min-height:66px;
+  }
+  .brand{display:inline-flex;align-items:center;gap:9px;font-weight:750;font-size:1.2rem;letter-spacing:-.02em;}
+  .brand-mark{
+    width:28px;height:28px;border-radius:8px;flex:none;
+    background:var(--surface-2);
+    display:grid;place-items:center;
+  }
+  .nav{display:flex;align-items:center;gap:26px;}
+  .nav a{color:var(--muted);font-size:.95rem;font-weight:550;transition:color .15s ease;}
+  .nav a:hover{color:var(--text);}
+  .nav .nav-cta{color:var(--lime);}
+  .nav-links{display:flex;align-items:center;gap:26px;}
+  .header-cta{padding:11px 20px;font-size:.95rem;}
+
+  /* ---------- Hero ---------- */
+  .hero{padding:clamp(48px,9vw,96px) 0 clamp(44px,8vw,84px);}
+  .hero-grid{display:grid;gap:clamp(32px,6vw,56px);align-items:center;grid-template-columns:1fr;}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:.82rem;font-weight:650;letter-spacing:.04em;text-transform:uppercase;
+    color:var(--lime);border:1px solid rgba(200,241,79,.32);
+    background:rgba(200,241,79,.08);
+    padding:7px 14px;border-radius:999px;margin-bottom:22px;
+  }
+  .hero h1{font-size:clamp(2.15rem,8.4vw,4rem);margin-bottom:20px;}
+  .hero h1 .accent{color:var(--lime);}
+  .hero-lede{font-size:clamp(1.02rem,2.4vw,1.2rem);color:var(--muted);max-width:56ch;margin-bottom:30px;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center;}
+  .hero-note{margin-top:18px;font-size:.88rem;color:var(--muted);}
+
+  .hero-panel{
+    background:linear-gradient(160deg,var(--surface),var(--bg-soft));
+    border:1px solid var(--line);border-radius:var(--radius-lg);
+    padding:22px;box-shadow:0 30px 60px -30px rgba(0,0,0,.7);
+  }
+  .panel-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px;}
+  .panel-title{font-size:.85rem;color:var(--muted);font-weight:600;}
+  .panel-badge{font-size:.72rem;font-weight:700;color:#08200f;background:var(--lime);padding:4px 10px;border-radius:999px;}
+  .lang-list{display:grid;gap:9px;}
+  .lang-list li{
+    display:flex;align-items:center;justify-content:space-between;gap:12px;
+    padding:11px 14px;border-radius:10px;
+    background:rgba(255,255,255,.035);border:1px solid var(--line);
+    font-size:.9rem;
+  }
+  .lang-list .code{color:var(--muted);font-size:.76rem;font-weight:700;letter-spacing:.06em;}
+  .lang-list .state{color:var(--lime);font-weight:650;font-size:.82rem;}
+
+  /* ---------- Sections ---------- */
+  .section{padding:clamp(48px,8vw,88px) 0;}
+  .section-head{max-width:640px;margin-bottom:clamp(32px,5vw,52px);}
+  .section-head h2{font-size:clamp(1.7rem,5vw,2.6rem);margin-bottom:14px;}
+  .section-head p{color:var(--muted);font-size:clamp(1rem,2.2vw,1.08rem);}
+
+  .benefits{display:grid;gap:20px;grid-template-columns:1fr;}
+  .benefit{
+    background:var(--surface);border:1px solid var(--line);
+    border-radius:var(--radius-lg);padding:clamp(22px,4vw,30px);
+    transition:border-color .18s ease,transform .18s ease;
+  }
+  .benefit:hover{border-color:rgba(200,241,79,.4);transform:translateY(-3px);}
+  .benefit-icon{
+    width:44px;height:44px;border-radius:12px;margin-bottom:18px;
+    display:grid;place-items:center;background:rgba(200,241,79,.12);color:var(--lime);
+  }
+  .benefit h3{font-size:1.18rem;margin-bottom:10px;}
+  .benefit p{color:var(--muted);font-size:.98rem;}
+
+  /* ---------- Pricing ---------- */
+  .pricing-grid{display:grid;gap:22px;grid-template-columns:1fr;align-items:start;}
+  .plan{
+    background:linear-gradient(165deg,var(--surface-2),var(--surface));
+    border:1px solid rgba(200,241,79,.35);
+    border-radius:var(--radius-lg);
+    padding:clamp(26px,5vw,38px);
+    box-shadow:0 40px 80px -44px rgba(200,241,79,.45);
+    max-width:520px;width:100%;
+  }
+  .plan h3{font-size:1.05rem;text-transform:uppercase;letter-spacing:.08em;color:var(--lime);margin-bottom:14px;}
+  .price{display:flex;align-items:baseline;gap:8px;margin-bottom:6px;}
+  .price .amount{font-size:clamp(2.4rem,7vw,3.2rem);font-weight:750;letter-spacing:-.03em;}
+  .price .period{color:var(--muted);font-size:1rem;}
+  .plan-sub{color:var(--muted);font-size:.95rem;margin-bottom:24px;}
+  .plan-features{display:grid;gap:12px;margin-bottom:28px;}
+  .plan-features li{display:flex;gap:11px;align-items:flex-start;font-size:.96rem;color:var(--text);}
+  .check{color:var(--lime);flex:none;margin-top:3px;}
+
+  /* ---------- Signup ---------- */
+  .signup{
+    background:linear-gradient(160deg,var(--surface),var(--bg-soft));
+    border:1px solid var(--line);border-radius:var(--radius-lg);
+    padding:clamp(26px,5vw,48px);
+    display:grid;gap:clamp(26px,4vw,44px);grid-template-columns:1fr;
+  }
+  .signup-copy h2{font-size:clamp(1.6rem,4.6vw,2.3rem);margin-bottom:14px;}
+  .signup-copy p{color:var(--muted);}
+  .signup-points{display:grid;gap:10px;margin-top:22px;}
+  .signup-points li{display:flex;gap:10px;align-items:flex-start;font-size:.94rem;color:var(--muted);}
+
+  .form-card{background:rgba(10,35,24,.55);border:1px solid var(--line);border-radius:var(--radius-md);padding:clamp(20px,4vw,28px);}
+  .field{margin-bottom:18px;}
+  .field label{display:block;font-size:.9rem;font-weight:600;margin-bottom:7px;}
+  .field input{
+    width:100%;font:inherit;color:var(--text);
+    background:#0B271B;border:1px solid var(--line);border-radius:10px;
+    padding:13px 14px;transition:border-color .15s ease,box-shadow .15s ease;
+  }
+  .field input::placeholder{color:#6E8578;}
+  .field input:focus{outline:none;border-color:var(--lime);box-shadow:0 0 0 3px rgba(200,241,79,.25);}
+  .field input[aria-invalid="true"]{border-color:#FF8A7A;box-shadow:0 0 0 3px rgba(255,138,122,.22);}
+  .field-error{color:#FFB3A8;font-size:.83rem;margin-top:7px;font-weight:550;}
+  .field-hint{color:var(--muted);font-size:.8rem;margin-top:7px;}
+  .form-status{margin-top:16px;font-size:.92rem;font-weight:600;color:var(--lime);min-height:1.3em;}
+  .form-status[hidden]{display:none;}
+  .form-note{margin-top:14px;font-size:.78rem;color:var(--muted);}
+  .btn[disabled]{opacity:.6;cursor:not-allowed;transform:none;}
+
+  /* ---------- Footer ---------- */
+  .site-footer{border-top:1px solid var(--line);padding:clamp(34px,6vw,54px) 0;margin-top:clamp(20px,4vw,40px);}
+  .footer-grid{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:flex-start;}
+  .footer-brand{max-width:320px;}
+  .footer-brand p{color:var(--muted);font-size:.92rem;margin-top:12px;}
+  .footer-nav{display:flex;flex-wrap:wrap;gap:22px;}
+  .footer-nav a{color:var(--muted);font-size:.92rem;transition:color .15s ease;}
+  .footer-nav a:hover{color:var(--lime);}
+  .footer-bottom{margin-top:30px;padding-top:22px;border-top:1px solid var(--line);color:var(--muted);font-size:.82rem;display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;}
+
+  /* ---------- Responsive ---------- */
+  @media (min-width:720px){
+    .hero-grid{grid-template-columns:1.05fr .95fr;}
+    .benefits{grid-template-columns:repeat(3,1fr);}
+    .signup{grid-template-columns:1fr 1fr;align-items:center;}
+    .pricing-grid{grid-template-columns:minmax(0,520px);justify-content:center;}
+  }
+  @media (max-width:719px){
+    .nav-links{display:none;}
+    .header-cta{padding:10px 16px;}
+  }
+  @media (max-width:360px){
+    .brand span{font-size:1.05rem;}
+    .btn{padding:14px 20px;font-size:.95rem;}
+  }
+
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto;}
+    *,*::before,*::after{transition:none !important;animation:none !important;}
+  }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Versalo home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="16" height="16" viewBox="0 0 32 32" fill="none"><path d="M8 10l8 13 8-13" stroke="#C8F14F" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      <span>Versalo</span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+      </div>
+      <a class="btn btn-primary header-cta" href="#signup">Get started</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">One-click Shopify localization</p>
+        <h1 id="hero-title">Sell in <span class="accent">30 languages</span> by Friday</h1>
+        <p class="hero-lede">
+          Versalo translates your entire Shopify store — product pages, collections and storefront copy —
+          into 30 languages in one click, so international shoppers read your catalog in their own language.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#signup">Translate my store</a>
+          <a class="btn btn-ghost" href="#pricing">See pricing</a>
+        </div>
+        <p class="hero-note">No theme rebuild required. Publish when you are ready.</p>
+      </div>
+
+      <div class="hero-panel" aria-hidden="true">
+        <div class="panel-head">
+          <p class="panel-title">Localizing · Aurora Wool Coat</p>
+          <span class="panel-badge">30 languages</span>
+        </div>
+        <ul class="lang-list">
+          <li><span>English <span class="code">EN</span></span><span class="state">Source</span></li>
+          <li><span>Español <span class="code">ES</span></span><span class="state">Ready</span></li>
+          <li><span>Français <span class="code">FR</span></span><span class="state">Ready</span></li>
+          <li><span>Deutsch <span class="code">DE</span></span><span class="state">Ready</span></li>
+          <li><span>日本語 <span class="code">JA</span></span><span class="state">Ready</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits -->
+  <section class="section" id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="features-title">Everything you need to sell across borders</h2>
+        <p>Three reasons merchants localize their Shopify store with Versalo.</p>
+      </div>
+
+      <div class="benefits">
+        <article class="benefit">
+          <div class="benefit-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 3 2.6 15 0 18M12 3c-2.6 3-2.6 15 0 18"/></svg>
+          </div>
+          <h3>Global Reach</h3>
+          <p>Reach the international customers already browsing your store. Versalo translates your product pages, collections and storefront copy into 30 languages, so shoppers in every region can browse in their own language instead of leaving at the first unfamiliar word.</p>
+        </article>
+
+        <article class="benefit">
+          <div class="benefit-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h10a4 4 0 0 1 4 4v10"/><path d="M13 15l5 4 5-4"/><path d="M4 5v14"/></svg>
+          </div>
+          <h3>Consistent Brand Voice</h3>
+          <p>Localized product descriptions only help if they still sound like your brand. Versalo keeps your terminology, tone and product naming aligned across every market, so shoppers get the same clear, on-brand experience from product page through to checkout.</p>
+        </article>
+
+        <article class="benefit">
+          <div class="benefit-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4.5 13H11l-1 9 8.5-11H12l1-9z"/></svg>
+          </div>
+          <h3>Faster Market Expansion</h3>
+          <p>Opening a new market no longer means weeks of copywriting and spreadsheets. One click produces a localized storefront, and additional languages can be switched on as you grow — turning international expansion into work you finish before the week is out.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="section" id="pricing" aria-labelledby="pricing-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="pricing-title">Simple, honest pricing</h2>
+        <p>One plan with everything you need to localize your store. No hidden tiers.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="plan">
+          <h3>Starter</h3>
+          <p class="price">
+            <span class="amount">$19</span>
+            <span class="period">/ month</span>
+          </p>
+          <p class="plan-sub">Localize your whole catalog and start selling internationally.</p>
+          <ul class="plan-features">
+            <li><svg class="check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>All 30 languages included</span></li>
+            <li><svg class="check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Unlimited product &amp; collection translations</span></li>
+            <li><svg class="check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Brand voice &amp; glossary control</span></li>
+            <li><svg class="check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>One-click publish to Shopify</span></li>
+            <li><svg class="check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Cancel anytime</span></li>
+          </ul>
+          <a class="btn btn-primary btn-block" href="#signup">Start with Starter</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Signup -->
+  <section class="section" id="signup" aria-labelledby="signup-title">
+    <div class="wrap">
+      <div class="signup">
+        <div class="signup-copy">
+          <h2 id="signup-title">Start your first translation</h2>
+          <p>Create your Versalo account and localize your Shopify store today.</p>
+          <ul class="signup-points">
+            <li><svg class="check" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Starter plan — $19/month</span></li>
+            <li><svg class="check" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>30 languages from day one</span></li>
+            <li><svg class="check" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>No theme rebuild required</span></li>
+          </ul>
+        </div>
+
+        <div class="form-card">
+          <form id="signup-form" novalidate>
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required
+                     placeholder="Ada Lovelace" aria-describedby="name-error">
+              <p class="field-error" id="name-error" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required
+                     inputmode="email" placeholder="you@store.com" aria-describedby="email-error">
+              <p class="field-error" id="email-error" hidden></p>
+            </div>
+
+            <button class="btn btn-primary btn-block" type="submit" id="submit-btn">Create my account</button>
+
+            <p class="form-status" id="form-status" role="status" aria-live="polite" hidden></p>
+            <p class="form-note">This is a product demo. Submissions are validated in your browser and are not stored on a server.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="Versalo home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 32 32" fill="none"><path d="M8 10l8 13 8-13" stroke="#C8F14F" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span>Versalo</span>
+        </a>
+        <p>One-click Shopify localization into 30 languages.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#signup">Get started</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Versalo. A fictional product created for a technical assessment.</span>
+      <span>No customer data is collected or stored.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  var form = document.getElementById("signup-form");
+  if (!form) return;
+
+  var nameInput = document.getElementById("name");
+  var emailInput = document.getElementById("email");
+  var nameError = document.getElementById("name-error");
+  var emailError = document.getElementById("email-error");
+  var status = document.getElementById("form-status");
+  var submitBtn = document.getElementById("submit-btn");
+
+  var submitted = false;
+  var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+  function showError(input, errorEl, message) {
+    input.setAttribute("aria-invalid", "true");
+    errorEl.textContent = message;
+    errorEl.hidden = false;
+  }
+
+  function clearError(input, errorEl) {
+    input.removeAttribute("aria-invalid");
+    errorEl.textContent = "";
+    errorEl.hidden = true;
+  }
+
+  function validateName() {
+    if (nameInput.value.trim() === "") {
+      showError(nameInput, nameError, "Please enter your name.");
+      return false;
+    }
+    clearError(nameInput, nameError);
+    return true;
+  }
+
+  function validateEmail() {
+    var value = emailInput.value.trim();
+    if (value === "") {
+      showError(emailInput, emailError, "Please enter your email address.");
+      return false;
+    }
+    if (!EMAIL_RE.test(value)) {
+      showError(emailInput, emailError, "Please enter a valid email address.");
+      return false;
+    }
+    clearError(emailInput, emailError);
+    return true;
+  }
+
+  // Clear a field's error as soon as the user starts fixing it.
+  nameInput.addEventListener("input", function () {
+    if (nameInput.getAttribute("aria-invalid") === "true") clearError(nameInput, nameError);
+  });
+  emailInput.addEventListener("input", function () {
+    if (emailInput.getAttribute("aria-invalid") === "true") clearError(emailInput, emailError);
+  });
+
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    // Guard against duplicate submissions before doing any work.
+    if (submitted) return;
+
+    var nameValid = validateName();
+    var emailValid = validateEmail();
+
+    if (!nameValid || !emailValid) {
+      // Invalid submission: focus the first invalid field, no analytics fired.
+      (nameValid ? emailInput : nameInput).focus();
+      return;
+    }
+
+    // Valid submission: lock the form so it can never fire twice.
+    submitted = true;
+    submitBtn.disabled = true;
+    nameInput.disabled = true;
+    emailInput.disabled = true;
+
+    status.textContent = "Thanks, " + nameInput.value.trim() + "! Your Starter account is ready to set up — check " + emailInput.value.trim() + " for the next step.";
+    status.hidden = false;
+
+    // Conversion event: fires exactly once, only on a successful valid signup.
+    window.dataLayer.push({event: "generate_lead", plan: "starter"});
+  });
+})();
+</script>
+</body>
+</html>
