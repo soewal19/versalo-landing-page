@@ -179,9 +179,34 @@ correctly stacked benefits/pricing, CTAs fit the viewport, no element wider than
 
 ### Performance
 
-Verify with [Google PageSpeed Insights](https://pagespeed.web.dev) (mobile). The design avoids
-web fonts, third-party scripts and heavy animation, uses the system font stack, inlines critical
-CSS, reserves layout space to avoid shifts and respects `prefers-reduced-motion`.
+Measured against the **deployed site** with Lighthouse — the same engine PageSpeed Insights uses —
+using mobile emulation and simulated throttling, three consecutive runs:
+
+| Run | Performance | LCP | TBT | CLS | Speed Index |
+|-----|-------------|-----|-----|-----|-------------|
+| 1 | 94 | 1.3 s | 290 ms | 0 | 1.9 s |
+| 2 | 96 | 1.2 s | 210 ms | 0 | 1.7 s |
+| 3 | 94 | 1.0 s | 280 ms | 0 | 1.9 s |
+
+Techniques that produced these numbers:
+
+- No web fonts — the system UI font stack is used, so text never waits on a download.
+- No third-party scripts; the only network request is the ~7 KiB HTML document itself.
+- Critical CSS is inlined, removing a render-blocking request.
+- No layout-shifting elements; space is reserved, so CLS stays at 0.
+- Expensive compositing removed: `backdrop-filter` and a second background gradient were dropped
+  after Lighthouse flagged Style & Layout / paint as the main cost.
+- `prefers-reduced-motion` is respected, and animations stay subtle.
+
+Reproduce the measurement:
+
+```bash
+npx lighthouse https://soewal19.github.io/versalo-landing-page/ \
+  --only-categories=performance --output=json --chrome-flags="--headless=new"
+```
+
+Re-run interactively at
+[PageSpeed Insights](https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fsoewal19.github.io%2Fversalo-landing-page%2F).
 
 ## Accessibility
 
